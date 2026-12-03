@@ -13,6 +13,22 @@ use Illuminate\Support\Facades\Route;
 |
 */
 
+//Route::get('/', function () {
+    //return view('sis');
+//});
+
 Route::get('/', function () {
-    return view('sis');
+    return view('guest.dashboard');
+});
+
+Route::get('/mahasiswa/dashboard', function () {
+    return view('mahasiswa.dashboard');
+});
+
+Route::get('/dosen/dashboard', function () {
+    return view('dosen.dashboard');
+});
+
+Route::get('/admin/dashboard', function () {
+    return view('admin.dashboard');
 });
