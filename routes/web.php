@@ -32,3 +32,23 @@ Route::get('/dosen/dashboard', function () {
 Route::get('/admin/dashboard', function () {
     return view('admin.dashboard');
 });
+
+Route::get('/mahasiswa/pengajuan-judul', function () {
+    return view('mahasiswa.pengajuan-judul');
+});
+
+Route::get('/mahasiswa/progres', function () {
+    return view('mahasiswa.progres');
+});
+
+Route::get('/mahasiswa/jadwal-bimbingan', function () {
+    return view('mahasiswa.jadwal-bimbingan');
+});
+
+Route::get('/mahasiswa/dokumen', function () {
+    return view('mahasiswa.dokumen');
+});
+
+Route::get('/mahasiswa/validasi', function () {
+    return view('mahasiswa.validasi');
+});

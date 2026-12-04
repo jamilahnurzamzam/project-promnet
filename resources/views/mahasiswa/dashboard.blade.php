@@ -10,7 +10,8 @@
             Dashboard
         </a>
 
-        <a href="#" class="block hover:bg-slate-700 p-3 rounded-lg">
+        <a href="/mahasiswa/pengajuan-judul"
+            class="block hover:bg-slate-700 p-3 rounded-lg">
             Pengajuan Judul
         </a>
 
@@ -18,21 +19,13 @@
             Dosen Pembimbing
         </a>
 
-        <a href="#" class="block hover:bg-slate-700 p-3 rounded-lg">
-            Progres Skripsi
-        </a>
+        <a href="/mahasiswa/progres">Progres Skripsi</a>
 
-        <a href="#" class="block hover:bg-slate-700 p-3 rounded-lg">
-            Dokumen Skripsi
-        </a>
+        <a href="/mahasiswa/dokumen">Dokumen Skripsi</a>
 
-        <a href="#" class="block hover:bg-slate-700 p-3 rounded-lg">
-            Jadwal Bimbingan
-        </a>
+        <a href="/mahasiswa/jadwal-bimbingan">Jadwal Bimbingan</a>
 
-        <a href="#" class="block hover:bg-slate-700 p-3 rounded-lg">
-            Validasi Penelitian
-        </a>
+        <a href="/mahasiswa/validasi">Validasi Penelitian</a>
     </nav>
 @endsection
 
