@@ -52,3 +52,27 @@ Route::get('/mahasiswa/dokumen', function () {
 Route::get('/mahasiswa/validasi', function () {
     return view('mahasiswa.validasi');
 });
+
+Route::get('/dosen/mahasiswa-bimbingan', function () {
+    return view('dosen.mahasiswa-bimbingan');
+});
+
+Route::get('/dosen/jadwal-bimbingan', function () {
+    return view('dosen.jadwal-bimbingan');
+});
+
+Route::get('/dosen/catatan-bimbingan', function () {
+    return view('dosen.catatan-bimbingan');
+});
+
+Route::get('/dosen/dokumen-mahasiswa', function () {
+    return view('dosen.dokumen-mahasiswa');
+});
+
+Route::get('/dosen/validasi-penelitian', function () {
+    return view('dosen.validasi-penelitian');
+});
+
+Route::get('/dosen/laporan-bimbingan', function () {
+    return view('dosen.laporan-bimbingan');
+});

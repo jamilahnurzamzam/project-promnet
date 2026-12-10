@@ -11,27 +11,28 @@
             Dashboard
         </a>
 
-        <a href="#" class="block hover:bg-slate-700 p-3 rounded-lg">
+        <a href="/dosen/mahasiswa-bimbingan"
+            class="block hover:bg-slate-700 p-3 rounded-lg">
             Mahasiswa Bimbingan
         </a>
 
-        <a href="#" class="block hover:bg-slate-700 p-3 rounded-lg">
+        <a href="/dosen/jadwal-bimbingan" class="block hover:bg-slate-700 p-3 rounded-lg">
             Jadwal Bimbingan
         </a>
 
-        <a href="#" class="block hover:bg-slate-700 p-3 rounded-lg">
+        <a href="/dosen/catatan-bimbingan" class="block hover:bg-slate-700 p-3 rounded-lg">
             Catatan Bimbingan
         </a>
 
-        <a href="#" class="block hover:bg-slate-700 p-3 rounded-lg">
+        <a href="/dosen/dokumen-mahasiswa" class="block hover:bg-slate-700 p-3 rounded-lg">
             Dokumen Mahasiswa
         </a>
 
-        <a href="#" class="block hover:bg-slate-700 p-3 rounded-lg">
+        <a href="/dosen/validasi-penelitian" class="block hover:bg-slate-700 p-3 rounded-lg">
             Validasi Penelitian
         </a>
 
-        <a href="#" class="block hover:bg-slate-700 p-3 rounded-lg">
+        <a href="/dosen/laporan-bimbingan" class="block hover:bg-slate-700 p-3 rounded-lg">
             Laporan Bimbingan
         </a>
     </nav>
