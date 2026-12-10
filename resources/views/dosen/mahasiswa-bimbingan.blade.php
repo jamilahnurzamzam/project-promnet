@@ -6,12 +6,12 @@
 @section('sidebar')
     <nav class="space-y-3">
         <a href="/dosen/dashboard"
-           class="block hover:bg-slate-700 p-3 rounded-lg">
+            class="block hover:bg-slate-700 p-3 rounded-lg">
             Dashboard
         </a>
 
         <a href="/dosen/mahasiswa-bimbingan"
-           class="block bg-emerald-700 p-3 rounded-lg">
+            class="block bg-emerald-700 p-3 rounded-lg">
             Mahasiswa Bimbingan
         </a>
 

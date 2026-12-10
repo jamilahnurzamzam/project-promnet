@@ -1,4 +1,3 @@
-
 @extends('layouts.app')
 
 @section('title', 'Data Mahasiswa')
@@ -7,12 +6,12 @@
 @section('sidebar')
     <nav class="space-y-3">
         <a href="/admin/dashboard"
-           class="block hover:bg-slate-700 p-3 rounded-lg">
+            class="block hover:bg-slate-700 p-3 rounded-lg">
             Dashboard
         </a>
 
         <a href="/admin/data-mahasiswa"
-           class="block bg-slate-700 p-3 rounded-lg">
+            class="block bg-slate-700 p-3 rounded-lg">
             Data Mahasiswa
         </a>
 
