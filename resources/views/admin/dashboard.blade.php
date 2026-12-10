@@ -7,43 +7,52 @@
 @section('sidebar')
     <nav class="space-y-3">
         <a href="/admin/dashboard"
-           class="block bg-slate-700 p-3 rounded-lg">
+            class="block bg-slate-700 p-3 rounded-lg">
             Dashboard
         </a>
 
-        <a href="#" class="block hover:bg-slate-700 p-3 rounded-lg">
+        <a href="/admin/data-mahasiswa"
+            class="block hover:bg-slate-700 p-3 rounded-lg">
             Data Mahasiswa
         </a>
 
-        <a href="#" class="block hover:bg-slate-700 p-3 rounded-lg">
+        <a href="/admin/data-dosen"
+            class="block hover:bg-slate-700 p-3 rounded-lg">
             Data Dosen
         </a>
 
-        <a href="#" class="block hover:bg-slate-700 p-3 rounded-lg">
+        <a href="/admin/data-prodi"
+            class="block hover:bg-slate-700 p-3 rounded-lg">
             Data Program Studi
         </a>
 
-        <a href="#" class="block hover:bg-slate-700 p-3 rounded-lg">
+        <a href="/admin/pengajuan-judul"
+            class="block hover:bg-slate-700 p-3 rounded-lg">
             Pengajuan Judul
         </a>
 
-        <a href="#" class="block hover:bg-slate-700 p-3 rounded-lg">
+        <a href="/admin/penentuan-pembimbing"
+            class="block hover:bg-slate-700 p-3 rounded-lg">
             Penentuan Pembimbing
         </a>
 
-        <a href="#" class="block hover:bg-slate-700 p-3 rounded-lg">
+        <a href="/admin/penugasan-validator"
+            class="block hover:bg-slate-700 p-3 rounded-lg">
             Penugasan Validator
         </a>
 
-        <a href="#" class="block hover:bg-slate-700 p-3 rounded-lg">
+        <a href="/admin/monitoring-bimbingan"
+            class="block hover:bg-slate-700 p-3 rounded-lg">
             Monitoring Bimbingan
         </a>
 
-        <a href="#" class="block hover:bg-slate-700 p-3 rounded-lg">
+        <a href="/admin/monitoring-validasi"
+            class="block hover:bg-slate-700 p-3 rounded-lg">
             Monitoring Validasi
         </a>
 
-        <a href="#" class="block hover:bg-slate-700 p-3 rounded-lg">
+        <a href="/admin/laporan"
+            class="block hover:bg-slate-700 p-3 rounded-lg">
             Laporan
         </a>
     </nav>

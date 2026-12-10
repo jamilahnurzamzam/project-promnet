@@ -76,3 +76,39 @@ Route::get('/dosen/validasi-penelitian', function () {
 Route::get('/dosen/laporan-bimbingan', function () {
     return view('dosen.laporan-bimbingan');
 });
+
+Route::get('/admin/data-mahasiswa', function () {
+    return view('admin.data-mahasiswa');
+});
+
+Route::get('/admin/data-dosen', function () {
+    return view('admin.data-dosen');
+});
+
+Route::get('/admin/data-prodi', function () {
+    return view('admin.data-prodi');
+});
+
+Route::get('/admin/pengajuan-judul', function () {
+    return view('admin.pengajuan-judul');
+});
+
+Route::get('/admin/penentuan-pembimbing', function () {
+    return view('admin.penentuan-pembimbing');
+});
+
+Route::get('/admin/penugasan-validator', function () {
+    return view('admin.penugasan-validator');
+});
+
+Route::get('/admin/monitoring-bimbingan', function () {
+    return view('admin.monitoring-bimbingan');
+});
+
+Route::get('/admin/monitoring-validasi', function () {
+    return view('admin.monitoring-validasi');
+});
+
+Route::get('/admin/laporan', function () {
+    return view('admin.laporan');
+});
