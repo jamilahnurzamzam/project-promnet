@@ -4,25 +4,22 @@ namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\HasMany;
-use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
-class Dosen extends Model
+class ProgramStudi extends Model
 {
     protected $fillable = [
-        'user_id',
-        'program_studi_id',
-        'nip',
-        'no_telepon',
-        'status',
+        'kode_prodi',
+        'nama_prodi',
+        'jenjang',
     ];
 
-    public function user(): BelongsTo
+    public function mahasiswas(): HasMany
     {
-        return $this->belongsTo(User::class);
+        return $this->hasMany(Mahasiswa::class);
     }
 
-    public function programStudi(): BelongsTo
+    public function dosens(): HasMany
     {
-        return $this->belongsTo(ProgramStudi::class);
+        return $this->hasMany(Dosen::class);
     }
 }
